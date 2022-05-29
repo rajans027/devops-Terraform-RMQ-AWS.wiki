@@ -288,10 +288,11 @@ else
 fi    
 ```
 
-at this point all the parameters should work fine and jobs should run without an error
+at this point all the Jenkin jon parameters (apply, plan and destroy) should work fine and jobs should run without an error
 
-FLow of things should look like
-RabbitMQ_Terraform_Build when ran with param Apply (Ansible check box selected), an aws host is provisioned and once its dynamically added to the inventory upon which ansible job runs and sets up the rabbitmq server 
+FLow of things should look like this
+RabbitMQ_Terraform_Build when ran with-param Apply (Ansible check box selected), an AWS EC2 host is provisioned and once is dynamically added to the inventory, upon which ansible job runs and sets up the rabbitmq server which can be accessed on EC2's public:15672
+
      
     
 
