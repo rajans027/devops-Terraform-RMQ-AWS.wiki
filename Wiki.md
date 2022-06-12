@@ -54,8 +54,7 @@ sudo chmod 400 /var/lib/jenkins/.ssh/rabbitmq.pem
 sudo chown jenkins:jenkins /var/lib/jenkins/.ssh/rabbitmq.pem
 ```
 
-Create a new Security group and Set Custom TCP for everywhere with the port 15672. This will be important for RMQ Later. Also, add an SSH rule to your preference
-
+Create a new Security group and Set Custom TCP for everywhere with the port 15672. This will be important for RMQ Later. Also, added SSH rules
 # GITHUB
 
 For Jenkins to access and view the config files, created a repo **DevOps-Terraform-RMQ-AWS**. Cloned it on the Jenkins-master node. Setup ssh key pairs to enable secure connection between Jenkins tool and Gihtub. Alternatively the standard username/password can be used too
