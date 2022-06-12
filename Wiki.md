@@ -13,7 +13,7 @@ Terraform
 Used a Ubuntu** Debian vm for Virtual box** spun up using this vagrant file 
 
 ```
-Vagrant.configure("1") do |config|
+Vagrant.configure("2") do |config|
     servers=[
         {
           :hostname => "Jenkins-master",
